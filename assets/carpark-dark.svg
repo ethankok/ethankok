@@ -13,6 +13,6 @@
   </style>
   <text class="lbl" x="16" y="24">HDB carparks &#8805;90% full right now</text>
   <text class="big" x="16" y="78">6.9%</text>
-  <path class="spark" d="M236.0,72.3 L243.1,84.1 L250.3,49.9 L257.4,77.5 L264.5,77.5 L271.7,76.2 L278.8,60.4 L285.9,56.5 L293.0,92.0 L300.2,78.8 L307.3,81.5 L314.4,82.8 L321.6,42.0 L328.7,81.5 L335.8,81.5 L343.0,81.5 L350.1,81.5 L357.2,67.0 L364.3,73.6 L371.5,82.8 L378.6,74.9 L385.7,74.9 L392.9,92.0 L400.0,70.9" pathLength="1" fill="none" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="spark" d="M236.0,84.1 L243.1,49.9 L250.3,77.5 L257.4,77.5 L264.5,76.2 L271.7,60.4 L278.8,56.5 L285.9,92.0 L293.0,78.8 L300.2,81.5 L307.3,82.8 L314.4,42.0 L321.6,81.5 L328.7,81.5 L335.8,81.5 L343.0,81.5 L350.1,67.0 L357.2,73.6 L364.3,82.8 L371.5,74.9 L378.6,74.9 L385.7,92.0 L392.9,70.9 L400.0,70.9" pathLength="1" fill="none" stroke="#5DCAA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <circle class="dot" cx="400.0" cy="70.9" r="3.5" fill="#5DCAA5"/>
 </svg>
